@@ -236,7 +236,7 @@ These experiences influence how I approach software: not simply as code, but as 
 
 Visit the live portfolio:
 
-**https://michaeldapaah.netlify.app/**
+**https://michael-dapaah-portfolio.netlify.app/**
 
 ---
 
