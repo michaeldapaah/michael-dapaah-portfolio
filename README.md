@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://michaeldapaah.netlify.app/">Live Portfolio</a> ·
+  <a href="https://michael-dapaah-portfolio.netlify.app/">Live Portfolio</a> ·
   <a href="https://www.linkedin.com/in/michaeldapaah">LinkedIn</a> ·
   <a href="https://github.com/michaeldapaah">GitHub</a>
 </p>
@@ -236,7 +236,7 @@ These experiences influence how I approach software: not simply as code, but as 
 
 Visit the live portfolio:
 
-**https://michaeldapaah.netlify.app/**
+**https://michael-dapaah-portfolio.netlify.app/**
 
 ---
 
